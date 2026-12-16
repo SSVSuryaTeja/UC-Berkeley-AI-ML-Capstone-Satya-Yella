@@ -1,0 +1,12 @@
+# Raw Olist data is downloaded by the notebook; don't commit it
+data/
+**/data/raw/
+*.zip
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
