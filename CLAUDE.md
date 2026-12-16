@@ -10,9 +10,11 @@ The current work is a single notebook, `EDA/notebooks/01_eda_and_baseline.ipynb`
 
 ## Running
 
-There is no package, build system, test suite, or requirements file. The stack is pandas, numpy, matplotlib, seaborn, scikit-learn, and Jupyter.
+There is no package, build system, or test suite. Dependencies (pandas, numpy, matplotlib, seaborn, scikit-learn, Jupyter) are in `requirements.txt`.
 
 ```bash
+pip install -r requirements.txt
+
 # Run the notebook headlessly and save outputs in place
 jupyter nbconvert --to notebook --execute --inplace EDA/notebooks/01_eda_and_baseline.ipynb
 ```
