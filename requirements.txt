@@ -1,0 +1,7 @@
+# Python 3.14 used for the verified run
+pandas>=3.0
+numpy>=2.5
+matplotlib>=3.11
+seaborn>=0.13.2
+scikit-learn>=1.10
+jupyter
